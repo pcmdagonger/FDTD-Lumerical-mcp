@@ -1,0 +1,1 @@
+"""FDTD MCP server package."""
